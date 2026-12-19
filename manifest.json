@@ -1,39 +1,39 @@
 {
   "schemaVersion": 2,
-  "version": 56,
-  "updatedEpoch": 1797583296,
+  "version": 57,
+  "updatedEpoch": 1797668232,
   "lists": [
     {
       "id": "block-set-1",
       "name": "Block Set 1 (Ads \u2014 EasyList lead)",
       "url": "https://dumore-apps.github.io/centinal-lists/blockerSet1.json",
-      "ruleCount": 5834,
-      "bytes": 1499981,
-      "sha256": "ec13d329f4a1007512bca213c919a8ef9df2505572c84c5f07915d0c6f84f5ab"
+      "ruleCount": 5814,
+      "bytes": 1499956,
+      "sha256": "a6ba6bbc97bb8d7e6da7576b9657093f5ee8763a1ea55a35c7bc64860d9b9eb4"
     },
     {
       "id": "block-set-2",
       "name": "Block Set 2 (Trackers \u2014 EasyPrivacy lead)",
       "url": "https://dumore-apps.github.io/centinal-lists/blockerSet2.json",
-      "ruleCount": 11995,
-      "bytes": 1499999,
-      "sha256": "a02364069316bd8e15b60976fbfe5bb7d957c7d601ee5898acefea27d919a8ab"
+      "ruleCount": 12016,
+      "bytes": 1499997,
+      "sha256": "98cb90f1d30d5b9bb1998161ceb2130571e57101f04ded3545230ffa33b07ce3"
     },
     {
       "id": "block-set-3",
       "name": "Block Set 3 (Annoyances \u2014 Fanboy lead)",
       "url": "https://dumore-apps.github.io/centinal-lists/blockerSet3.json",
-      "ruleCount": 8339,
-      "bytes": 1499963,
-      "sha256": "7c35a7c6c076772bfdd2205254c6cef654776499ada4cb58f493b99c1bee33ca"
+      "ruleCount": 8338,
+      "bytes": 1499950,
+      "sha256": "76360074db294b9930c84e9bac43a75903d08c7a34397587ba35e66e04855b04"
     },
     {
       "id": "block-set-4",
       "name": "Block Set 4 (AdGuard + regional lead)",
       "url": "https://dumore-apps.github.io/centinal-lists/blockerSet4.json",
-      "ruleCount": 6889,
-      "bytes": 1499960,
-      "sha256": "017d02921a93376b7d351928ff29226a240b13ad0b5f1e4ed4183f2450d825e0"
+      "ruleCount": 6897,
+      "bytes": 1499987,
+      "sha256": "0a127cf37637ca0eb24fd0fcb839182264adbe8fcd2ab07412724fb8081052cb"
     }
   ],
   "sources": [
@@ -42,7 +42,7 @@
       "name": "EasyList",
       "category": "ads",
       "license": "GPL-3.0",
-      "ruleCount": 7018,
+      "ruleCount": 7020,
       "url": "https://easylist.to/easylist/easylist.txt"
     },
     {
@@ -66,7 +66,7 @@
       "name": "IndianList",
       "category": "regional",
       "license": "GPL-3.0",
-      "ruleCount": 2528,
+      "ruleCount": 2530,
       "url": "https://easylist-downloads.adblockplus.org/indianlist.txt"
     },
     {
@@ -82,7 +82,7 @@
       "name": "AdGuard Base",
       "category": "ads",
       "license": "GPL-3.0",
-      "ruleCount": 1550,
+      "ruleCount": 1551,
       "url": "https://filters.adtidy.org/extension/safari/filters/2.txt"
     }
   ]

@@ -1,39 +1,39 @@
 {
   "schemaVersion": 2,
-  "version": 59,
-  "updatedEpoch": 1797844892,
+  "version": 60,
+  "updatedEpoch": 1798016275,
   "lists": [
     {
       "id": "block-set-1",
       "name": "Block Set 1 (Ads \u2014 EasyList lead)",
       "url": "https://dumore-apps.github.io/centinal-lists/blockerSet1.json",
-      "ruleCount": 5827,
-      "bytes": 1499999,
-      "sha256": "4588184136e25f7a84fd32b7e0628032d1b1abe1efd38ab9e33f085f0ae55e5e"
+      "ruleCount": 5837,
+      "bytes": 1499976,
+      "sha256": "97b16443e57113c138d4b04d90bc751955e3c4efd1185c1a9e766262604e8e01"
     },
     {
       "id": "block-set-2",
       "name": "Block Set 2 (Trackers \u2014 EasyPrivacy lead)",
       "url": "https://dumore-apps.github.io/centinal-lists/blockerSet2.json",
-      "ruleCount": 12003,
-      "bytes": 1499997,
-      "sha256": "b3b5541f61690f9d56abeda0ebac6a02a01c19889c18a55d34cc33c37c067bbf"
+      "ruleCount": 11990,
+      "bytes": 1499996,
+      "sha256": "717790e746e3bcb9f2ff7e47d78b81b3eed1e6fb3e83c3a5c4c266401769511a"
     },
     {
       "id": "block-set-3",
       "name": "Block Set 3 (Annoyances \u2014 Fanboy lead)",
       "url": "https://dumore-apps.github.io/centinal-lists/blockerSet3.json",
-      "ruleCount": 8343,
-      "bytes": 1499949,
-      "sha256": "f7816e59c2244c607386c8aca681af15b39e529160220596d8791f849bcefea6"
+      "ruleCount": 8376,
+      "bytes": 1499948,
+      "sha256": "1853562f4d06b4de0008d41f86058c08c307da941774193e12504f170f0685f0"
     },
     {
       "id": "block-set-4",
       "name": "Block Set 4 (AdGuard + regional lead)",
       "url": "https://dumore-apps.github.io/centinal-lists/blockerSet4.json",
-      "ruleCount": 6891,
-      "bytes": 1499983,
-      "sha256": "afcdd7d74d43a178293cbdc9920374c88d9caf6151864cf95bc78592d39059b7"
+      "ruleCount": 6853,
+      "bytes": 1499992,
+      "sha256": "295f06598efaa06408878fc99fe819fb83b4b6a41ccd8f93742ce6554323ee46"
     }
   ],
   "sources": [
@@ -42,7 +42,7 @@
       "name": "EasyList",
       "category": "ads",
       "license": "GPL-3.0",
-      "ruleCount": 7024,
+      "ruleCount": 7029,
       "url": "https://easylist.to/easylist/easylist.txt"
     },
     {
@@ -50,7 +50,7 @@
       "name": "EasyPrivacy",
       "category": "privacy",
       "license": "GPL-3.0",
-      "ruleCount": 12197,
+      "ruleCount": 12200,
       "url": "https://easylist.to/easylist/easyprivacy.txt"
     },
     {
@@ -58,7 +58,7 @@
       "name": "Fanboy's Annoyances",
       "category": "annoyances",
       "license": "GPL-3.0",
-      "ruleCount": 2143,
+      "ruleCount": 2137,
       "url": "https://secure.fanboy.co.nz/fanboy-annoyance.txt"
     },
     {
@@ -66,7 +66,7 @@
       "name": "IndianList",
       "category": "regional",
       "license": "GPL-3.0",
-      "ruleCount": 2522,
+      "ruleCount": 2512,
       "url": "https://easylist-downloads.adblockplus.org/indianlist.txt"
     },
     {
